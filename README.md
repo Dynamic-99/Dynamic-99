@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Arpit Pandhare
 
 🎓 2026 Engineering Student
-💻 **Aspiring DevOps & Cloud Engineer | Backend & Automation Enthusiast**
+💻 **Aspiring DevOps & Cloud Engineer | Automation Enthusiast**
 📍 India
 
 ---
