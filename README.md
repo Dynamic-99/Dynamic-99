@@ -38,7 +38,7 @@ eager to gain hands-on experience and contribute to real-world IT projects while
 
 * **Location:** Pune, Maharashtra, India
 * **Target Roles:** Jr DevOps Engineer | Cloud Operations Associate | Associate System Engineer | Site Reliability Engineer (SRE) |Linux / Systems Administrator
-* **LinkedIn:** [[Add your LinkedIn URL](https://www.linkedin.com/in/arpit-pandhare09/)]
+* **LinkedIn:** [[Link](https://www.linkedin.com/in/arpit-pandhare09/)]
 
 <!--
 **Dynamic-99/Dynamic-99** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
