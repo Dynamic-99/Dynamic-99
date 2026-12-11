@@ -1,66 +1,44 @@
 # 👋 Hi, I'm Arpit Pandhare
 
-🎓 Final Year Engineering Student
-💻 Software Developer | AI/ML Enthusiast | Data Analyst
+🎓 2026 Engineering Student
+💻 **Aspiring DevOps & Cloud Engineer | Backend & Automation Enthusiast**
 📍 India
 
 ---
 
 ## 🚀 About Me
 
-* 🧠 Building projects in **Machine Learning, Deep Learning & Computer Vision**
-* 👁️ Final Year Project:
-  **Precise Segmentation of Optic Disc and Cup for Early Glaucoma Detection**
-* ☁️ Learning **Cloud Computing (Beginner )**
-* 🌐 Exploring **IoT Systems & Real-Time Data Processing**
-* 📊 Skilled in **Data Analysis & Visualization**
+Aspiring DevOps & Cloud Engineer with an engineering background, Familiar with Linux, Python, core cloud & DevOps
+concepts, with an interest in automation, CI/CD, and cloud infrastructure. A quick learner with a problem-solving mindset,
+eager to gain hands-on experience and contribute to real-world IT projects while growing in the DevOps & Cloud domain.
 
 ---
 
-## 🛠️ Tech Stack
+### 🛠️ Tech Stack & DevOps Toolkit
 
-### 👨‍💻 Programming Languages
-
-* Python
-* SQL
-
-### ⚡ Backend Development
-
-* FastAPI 🚀
-* REST API Development
-* API Integration
-
-### 📊 Data Science & ML
-
-* Pandas, NumPy
-* Matplotlib, Seaborn
-* Scikit-learn
-* TensorFlow / CNN
+* **Cloud & Orchestration:** AWS (EC2, VPC, IAM, S3, ELB/ALB, Auto Scaling, AMI), Kubernetes (`kubectl`), Linux Administration
+* **Containers & CI/CD:** Docker, Git, GitHub Actions, Automated Deployment Workflows
+* **Scripting & Backend:** Python, Linux Shell Scripting
+* **Databases & Monitoring:** PostgreSQL, MySQL, Redis, CloudWatch
 
 
-### ⚙️ Tools & Technologies
+### 🚀 Featured Infrastructure & Engineering Projects
 
-* Git & GitHub
-* Linux
-* Jupyter Notebook
-* VS Code / Antigravity
+* **Highly Available Web Application on AWS** | *Linux, EC2, AMI, ALB, Auto Scaling*
+  * Deployed and hosted a live web application on an Amazon Linux EC2 instance, configuring the server environment and web permissions via SSH.
+  * Secured network access by setting up custom Security Groups with strict inbound and outbound rules for web traffic and SSH.
+  * Built a custom Amazon Machine Image (AMI) of the configured server to standardize deployments and quickly launch identical instances.
+  * Configured an Application Load Balancer & an Auto Scaling Group across multiple Availability Zones to handle traffic spikes and replace unhealthy instances automatically.
 
-### ☁️ Cloud & Others (Learning)
+* **Backend & Security Workflows (Astraeus Next Gen)** | *Python, FastAPI, PostgreSQL, Linux*
+  * Built modular FastAPI services with JWT authentication, database integration, and automated/penetration testing workflows.
 
-* AWS (Basics)
-* IoT Architecture
-* Edge vs Cloud Computing
+* **IoT Smart Energy Monitoring System** | *ESP32, Embedded C, Telemetry Dashboard*
+  * Engineered a wireless telemetry pipeline with real-time dashboard integration and energy efficiency tracking.
 
----
-
-## 📌 Projects
-
-### 👁️ Eye Disease Detection (Glaucoma Detection)
-
-* Built using **CNN & Deep Learning**
-* Segment optic disc & cup
-* Used metrics like **Dice Score & CDR Ratio**
-* Focus: Early disease detection
+* **Location:** Pune, Maharashtra, India
+* **Target Roles:** Jr DevOps Engineer | Cloud Operations Associate | Associate System Engineer | Site Reliability Engineer (SRE) |Linux / Systems Administrator
+* **LinkedIn:** [[Add your LinkedIn URL](https://www.linkedin.com/in/arpit-pandhare09/)]
 
 <!--
 **Dynamic-99/Dynamic-99** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
